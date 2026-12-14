@@ -16,7 +16,7 @@ dependencyResolutionManagement {
 
             // Non Paper
             version("guava", "33.3.1-jre")
-            version("jaxb-runtime", "4.0.9")
+            version("jaxb-runtime", "4.0.10")
             version("caffeine", "3.2.4")
             version("h2", "2.5.252")
             version("mariadb-java-client", "3.5.11")
